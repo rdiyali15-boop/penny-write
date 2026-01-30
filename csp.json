@@ -1,0 +1,44 @@
+{
+  "default-src": ["'self'"],
+  "script-src": [
+    "'self'",
+    "'unsafe-inline'",
+    "'unsafe-eval'"
+  ],
+  "style-src": [
+    "'self'",
+    "'unsafe-inline'",
+    "http://localhost:4444",
+    "https://*"
+  ],
+  "img-src": [
+    "'self'",
+    "data:",
+    "https: data:",
+    "http://localhost:4444",
+    "https://www.google-analytics.com",
+    "https://*"
+  ],
+  "font-src": [
+    "'self'",
+    "data:",
+    "http://localhost:4444",
+    "https://*"
+  ],
+  "connect-src": [
+    "'self'",
+    "http://localhost:4444",
+    "https://www.google-analytics.com",
+    "https://www.googletagmanager.com"
+  ],
+  "frame-src": [
+    "'self'",
+    "http://localhost:4444"
+  ],
+  "object-src": ["'none'"],
+  "base-uri": ["'self'"],
+  "form-action": ["'self'"],
+  "frame-ancestors": ["'self'"],
+  "upgrade-insecure-requests": true,
+  "block-all-mixed-content": true
+}
